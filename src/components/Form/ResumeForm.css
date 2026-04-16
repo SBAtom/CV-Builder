@@ -1,0 +1,85 @@
+.resume-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-5);
+  border-radius: var(--border-radius-lg);
+  backdrop-filter: blur(10px);
+}
+
+.form-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--color-bg-primary);
+  padding-bottom: var(--spacing-2);
+  margin-bottom: var(--spacing-2);
+}
+
+.form-section-header h2 {
+  font-size: 1.1rem;
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.form-row {
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  flex: 1;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.textarea-base {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Helper for list items */
+.list-item-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-4);
+  background-color: var(--color-bg-secondary);
+  position: relative;
+}
+
+.btn-remove {
+  position: absolute;
+  top: var(--spacing-2);
+  right: var(--spacing-2);
+  color: var(--color-text-tertiary);
+  padding: var(--spacing-1);
+  border-radius: var(--border-radius-sm);
+}
+
+.btn-remove:hover {
+  color: var(--color-danger);
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.btn-add {
+  margin-top: var(--spacing-2);
+  width: 100%;
+  border-style: dashed;
+}

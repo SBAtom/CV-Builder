@@ -1,0 +1,105 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--color-bg-primary);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-6);
+  height: 64px;
+  background-color: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--color-shadow);
+  z-index: 10;
+}
+
+.header-brand h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.header-brand span {
+  color: var(--color-primary);
+}
+
+.header-actions {
+  display: flex;
+  gap: var(--spacing-3);
+}
+
+.app-main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.app-sidebar {
+  width: var(--sidebar-width);
+  min-width: 350px;
+  background-color: var(--color-bg-form);
+  border-right: 1px solid var(--color-border);
+  overflow-y: auto;
+  box-shadow: 4px 0 16px var(--color-shadow);
+  z-index: 5;
+}
+
+.sidebar-inner {
+  padding: var(--spacing-6);
+}
+
+.app-preview {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--color-text-secondary); /* Darker background to contrast paper */
+  padding: var(--spacing-8);
+  display: flex;
+  justify-content: center;
+}
+
+.preview-container {
+  width: 210mm; /* A4 Width */
+  min-height: 297mm; /* A4 Height */
+  background-color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  margin: 0 auto;
+}
+
+/* Scrollbar styling for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--border-radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-tertiary);
+}
+
+@media print {
+  .preview-container {
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: auto !important;
+  }
+  
+  /* Prevent margin and headers added by browsers */
+  @page {
+    size: A4;
+    margin: 0mm;
+  }
+}
